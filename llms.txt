@@ -1,7 +1,7 @@
 # Leakcade
 > AI-assisted security and bug review for public GitHub repos built with AI coding tools. $19 per check, HTML + PDF report by email within ~1 hour, with copy-paste fix prompts for Cursor and Claude Code. Status: pre-launch.
 
-Last updated: 2026-11-15
+Last updated: 2026-11-17
 
 ## Key facts
 - Free teaser: scanners only (gitleaks, Semgrep, Bandit, OSV, package-name check, auth-route check). Score, counts by severity, one redacted sample finding. No fix prompts. Cap 20 MB, rate-limited. Email required; newsletter opt-in unchecked by default.
@@ -83,6 +83,7 @@ Last updated: 2026-11-15
 - [Supabase Auth security settings to check before launch](https://leakcade.com/guides/supabase-auth-security-settings/)
 - [Supabase Edge Functions security: verify_jwt, secrets and RLS](https://leakcade.com/guides/supabase-edge-functions-security/)
 - [getSession vs getUser: what to trust in Supabase server code](https://leakcade.com/guides/supabase-getsession-vs-getuser/)
+- [Supabase MCP security: scope, read-only, approvals](https://leakcade.com/guides/supabase-mcp-security/)
 - [Supabase Realtime security: private channels and RLS](https://leakcade.com/guides/supabase-realtime-security/)
 - [Test RLS with a second account: user B must see 0 rows](https://leakcade.com/guides/supabase-rls-second-account-test/)
 - [Service role key in the browser](https://leakcade.com/guides/supabase-service-role-in-browser/)
