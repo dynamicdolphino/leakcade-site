@@ -1,7 +1,7 @@
 # Leakcade
 > AI-assisted security and bug review for public GitHub repos built with AI coding tools. $19 per check, HTML + PDF report by email within ~1 hour, with copy-paste fix prompts for Cursor and Claude Code. Status: pre-launch.
 
-Last updated: 2026-11-17
+Last updated: 2026-11-19
 
 ## Key facts
 - Free teaser: scanners only (gitleaks, Semgrep, Bandit, OSV, package-name check, auth-route check). Score, counts by severity, one redacted sample finding. No fix prompts. Cap 20 MB, rate-limited. Email required; newsletter opt-in unchecked by default.
@@ -73,6 +73,7 @@ Last updated: 2026-11-17
 - [Prompt injection: how to protect an app with an LLM inside](https://leakcade.com/guides/prompt-injection-ai-apps/)
 - [Rate limit AI API route: stop abuse and bill spikes](https://leakcade.com/guides/rate-limit-ai-endpoints/)
 - [XSS in React: dangerouslySetInnerHTML, markdown and links](https://leakcade.com/guides/react-xss-ai-generated-code/)
+- [Replit security: covered vs your job](https://leakcade.com/guides/replit-app-security/)
 - [Rotate API keys after a host breach: the checklist](https://leakcade.com/guides/rotate-keys-after-host-breach/)
 - [Rotate Supabase keys without downtime: the safe order](https://leakcade.com/guides/rotate-supabase-keys-zero-downtime/)
 - [Security headers for Next.js: CSP, HSTS and the rest](https://leakcade.com/guides/security-headers-csp-nextjs/)
