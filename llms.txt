@@ -1,7 +1,7 @@
 # Leakcade
 > AI-assisted security and bug review for public GitHub repos built with AI coding tools. $19 per check, HTML + PDF report by email within ~1 hour, with copy-paste fix prompts for Cursor and Claude Code. Status: pre-launch.
 
-Last updated: 2026-11-19
+Last updated: 2026-11-20
 
 ## Key facts
 - Free teaser: scanners only (gitleaks, Semgrep, Bandit, OSV, package-name check, auth-route check). Score, counts by severity, one redacted sample finding. No fix prompts. Cap 20 MB, rate-limited. Email required; newsletter opt-in unchecked by default.
@@ -89,6 +89,7 @@ Last updated: 2026-11-19
 - [Test RLS with a second account: user B must see 0 rows](https://leakcade.com/guides/supabase-rls-second-account-test/)
 - [Service role key in the browser](https://leakcade.com/guides/supabase-service-role-in-browser/)
 - [Test Supabase RLS from outside with curl, SQL and pgTAP](https://leakcade.com/guides/test-supabase-rls/)
+- [v0 security: covered vs your job](https://leakcade.com/guides/v0-app-security/)
 - [Webhook signature verification beyond Stripe](https://leakcade.com/guides/webhook-signature-verification/)
 - [Zod input validation for Next.js API routes and server actions](https://leakcade.com/guides/zod-input-validation-api-routes/)
 - [Sponsors](https://leakcade.com/sponsors/)
