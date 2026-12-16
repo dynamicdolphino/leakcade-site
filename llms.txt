@@ -1,7 +1,7 @@
 # Leakcade
 > AI-assisted security and bug review for public GitHub repos built with AI coding tools. $19 per check, HTML + PDF report by email within ~1 hour, with copy-paste fix prompts for Cursor and Claude Code. Status: pre-launch.
 
-Last updated: 2026-11-20
+Last updated: 2026-12-15
 
 ## Key facts
 - Free teaser: scanners only (gitleaks, Semgrep, Bandit, OSV, package-name check, auth-route check). Score, counts by severity, one redacted sample finding. No fix prompts. Cap 20 MB, rate-limited. Email required; newsletter opt-in unchecked by default.
@@ -56,6 +56,7 @@ Last updated: 2026-11-20
 - [Find secrets in git history and what to do next](https://leakcade.com/guides/find-secrets-in-git-history/)
 - [Firebase security rules: fix test mode and open access](https://leakcade.com/guides/firebase-security-rules/)
 - [GitHub Actions secrets: lock down your CI before it leaks](https://leakcade.com/guides/github-actions-secrets-security/)
+- [Gitleaks vs TruffleHog: which secret scanner to run](https://leakcade.com/guides/gitleaks-vs-trufflehog/)
 - [Hide API keys in a React frontend with a server proxy](https://leakcade.com/guides/hide-api-keys-react-frontend/)
 - [IDOR in API routes: stop users reading each other's data](https://leakcade.com/guides/idor-api-routes/)
 - [Insecure file uploads: stop scripts, huge files and bad filenames](https://leakcade.com/guides/insecure-file-uploads/)
