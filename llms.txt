@@ -54,6 +54,7 @@ Last updated: 2026-12-16
 - [.env file leaks: fix them on GitHub, Vercel and Netlify](https://leakcade.com/guides/env-file-leaks-vercel-netlify/)
 - [Exposed admin routes: why hiding /admin doesn't protect it](https://leakcade.com/guides/exposed-admin-routes/)
 - [Find secrets in git history and what to do next](https://leakcade.com/guides/find-secrets-in-git-history/)
+- [Firebase API key exposed? What it reaches and how to lock it](https://leakcade.com/guides/firebase-api-key/)
 - [Firebase security rules: fix test mode and open access](https://leakcade.com/guides/firebase-security-rules/)
 - [GitHub Actions secrets: lock down your CI before it leaks](https://leakcade.com/guides/github-actions-secrets-security/)
 - [Gitleaks vs TruffleHog: which secret scanner to run](https://leakcade.com/guides/gitleaks-vs-trufflehog/)
