@@ -407,3 +407,32 @@ footer .wrap{gap:32px}
   .hub-search{padding:10px 12px;gap:8px}
   .hub-search input[type=search]{font-size:16px} /* keep 16px to avoid iOS zoom */
 }
+/* hub 2026-12: key guides per topic + archive /guides/all/ */
+.guides .g-n{text-transform:uppercase}
+.guides .g-date{display:block;margin-top:12px;font:400 11px Pix;letter-spacing:.05em;color:var(--mu2);text-transform:uppercase}
+.guides a{display:flex;flex-direction:column}.guides .g-date{margin-top:auto;padding-top:12px}
+.hub-new{margin-top:26px}
+.hub-new-hd{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
+.hub-new h2{margin:0;font-size:clamp(22px,3vw,28px);letter-spacing:-.02em}
+.hub-more,.topic-more a{font:400 11px Pix;letter-spacing:.05em;text-transform:uppercase;color:var(--ac);text-decoration:none;border-bottom:1px solid rgba(200,255,61,.4);padding-bottom:2px}
+.hub-more:hover,.topic-more a:hover{border-bottom-color:var(--ac)}
+.guides--new{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px}
+.guides--new a{border-color:rgba(200,255,61,.35);background:linear-gradient(180deg,rgba(200,255,61,.07),transparent 120px),var(--bg2)}
+.hub .topic .guides{grid-template-columns:repeat(3,minmax(0,1fr))}
+.art .topic-more{margin:14px 0 10px}
+.arch-back{margin:0 0 6px}.arch-back a{font:400 11px Pix;letter-spacing:.05em;text-transform:uppercase;color:var(--mu);text-decoration:none}
+.arch-back a::before{content:"< ";color:var(--ac)}.arch-back a:hover{color:var(--ac)}
+.arch-month{padding:16px 20px 10px}
+.arch-hd{align-items:baseline}.arch-hd h2{margin:0}
+.arch-list{list-style:none;margin:10px 0 0;padding:0}
+.art .arch-list li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;align-items:baseline;gap:6px 14px;margin:0;padding:11px 0;border-top:1px solid var(--line2)}
+.arch-list li:first-child{border-top:0}
+.arch-list li[hidden]{display:none !important}
+.arch-list time{font:400 11px Pix;letter-spacing:.05em;color:var(--mu2);text-transform:uppercase}
+.arch-list a{color:var(--ink);text-decoration:none;font-weight:500;line-height:1.35}
+.arch-list a:hover{color:var(--ac);text-decoration:underline}
+.arch-tag{display:inline-flex;align-items:center;gap:6px;font:400 10px Pix;letter-spacing:.05em;color:var(--mu);text-transform:uppercase;white-space:nowrap}
+.arch-tag .tag-ic{width:14px;height:14px;color:var(--ac)}
+@media (max-width:900px){.hub .topic .guides,.guides--new{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){.hub .topic .guides,.guides--new{grid-template-columns:1fr}
+ .art .arch-list li{grid-template-columns:54px minmax(0,1fr)}.arch-tag{grid-column:2}}

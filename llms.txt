@@ -21,7 +21,8 @@ Last updated: 2026-12-16
 ## Pages
 - [Product facts](https://leakcade.com/about/)
 - [Security & data handling](https://leakcade.com/security/)
-- [All security guides](https://leakcade.com/guides/)
+- [Security guides by topic](https://leakcade.com/guides/)
+- [All security guides, newest first](https://leakcade.com/guides/all/)
 - [Sample report (example)](https://leakcade.com/sample-report/)
 - [Example free scan](https://leakcade.com/free-scan-example/)
 - [Is my AI-generated code secure?](https://leakcade.com/guides/secure-ai-code/)
