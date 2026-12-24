@@ -61,6 +61,7 @@ Last updated: 2026-12-24
 - [GitHub Actions secrets: lock down your CI before it leaks](https://leakcade.com/guides/github-actions-secrets-security/)
 - [Gitleaks vs TruffleHog: which secret scanner to run](https://leakcade.com/guides/gitleaks-vs-trufflehog/)
 - [Hide API keys in a React frontend with a server proxy](https://leakcade.com/guides/hide-api-keys-react-frontend/)
+- [HttpOnly cookie: what it blocks and the flags it needs](https://leakcade.com/guides/httponly-cookie/)
 - [IDOR in API routes: stop users reading each other's data](https://leakcade.com/guides/idor-api-routes/)
 - [Insecure file uploads: stop scripts, huge files and bad filenames](https://leakcade.com/guides/insecure-file-uploads/)
 - [Is Claude Code safe? 31 CVE records and the settings to fix](https://leakcade.com/guides/is-claude-code-safe/)
