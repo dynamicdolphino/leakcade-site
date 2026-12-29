@@ -1,7 +1,7 @@
 # Leakcade
 > AI-assisted security and bug review for public GitHub repos built with AI coding tools. $19 per check, HTML + PDF report by email within ~1 hour, with copy-paste fix prompts for Cursor and Claude Code. Status: pre-launch.
 
-Last updated: 2026-12-24
+Last updated: 2026-12-29
 
 ## Key facts
 - Free teaser: scanners only (gitleaks, Semgrep, Bandit, OSV, package-name check, auth-route check). Score, counts by severity, one redacted sample finding. No fix prompts. Cap 20 MB, rate-limited. Email required; newsletter opt-in unchecked by default.
@@ -74,6 +74,7 @@ Last updated: 2026-12-24
 - [NoSQL injection in Express and MongoDB: login bypass fix](https://leakcade.com/guides/mongodb-nosql-injection/)
 - [Multi-tenant data isolation: keep each org's data apart](https://leakcade.com/guides/multi-tenant-data-isolation/)
 - [Next.js middleware is not enough to protect your routes](https://leakcade.com/guides/nextjs-middleware-auth-bypass/)
+- [npm audit fix: what it fixes, what it skips, what can wait](https://leakcade.com/guides/npm-audit-fix/)
 - [npm supply chain attacks: what AI-built apps get wrong](https://leakcade.com/guides/npm-supply-chain-attacks-vibe-coding/)
 - [Public S3 bucket: check it from outside and lock it down](https://leakcade.com/guides/open-storage-buckets/)
 - [Password reset security: tokens, expiry, enumeration](https://leakcade.com/guides/password-reset-security/)
